@@ -1,0 +1,20 @@
+# ninja log v6
+15	2141	7552586213130524	EinsteinChess_autogen/timestamp	5fdcacc437677c1c
+15	2141	7552586213130524	EinsteinChess_autogen/mocs_compilation.cpp	5fdcacc437677c1c
+15	2141	7552586213130524	E:/QT/project/EinsteinChess/build/Desktop_Qt_6_7_2_MinGW_64_bit-Release/EinsteinChess_autogen/timestamp	5fdcacc437677c1c
+15	2141	7552586213130524	E:/QT/project/EinsteinChess/build/Desktop_Qt_6_7_2_MinGW_64_bit-Release/EinsteinChess_autogen/mocs_compilation.cpp	5fdcacc437677c1c
+2473	5089	7552586218870871	CMakeFiles/EinsteinChess.dir/gameengine.cpp.obj	28df785133cc0f88
+2699	5099	7552586221123920	CMakeFiles/EinsteinChess.dir/board.cpp.obj	a7caa353c27bcae8
+2150	5271	7552586215638991	CMakeFiles/EinsteinChess.dir/EinsteinChess_autogen/mocs_compilation.cpp.obj	6afae5c8658b9855
+2236	5286	7552586216496904	CMakeFiles/EinsteinChess.dir/main.cpp.obj	e14ab055e5c509d0
+2571	5715	7552586219840884	CMakeFiles/EinsteinChess.dir/diceinputdialog.cpp.obj	f5daf96714d23143
+2322	5925	7552586217355220	CMakeFiles/EinsteinChess.dir/widget.cpp.obj	40c41daad87fb29f
+25	1678	7552587764426486	EinsteinChess_autogen/timestamp	5fdcacc437677c1c
+25	1678	7552587764426486	EinsteinChess_autogen/mocs_compilation.cpp	5fdcacc437677c1c
+25	1678	7552587764426486	E:/QT/project/EinsteinChess/build/Desktop_Qt_6_7_2_MinGW_64_bit-Release/EinsteinChess_autogen/timestamp	5fdcacc437677c1c
+25	1678	7552587764426486	E:/QT/project/EinsteinChess/build/Desktop_Qt_6_7_2_MinGW_64_bit-Release/EinsteinChess_autogen/mocs_compilation.cpp	5fdcacc437677c1c
+1966	3830	7552587769756849	CMakeFiles/EinsteinChess.dir/board.cpp.obj	a7caa353c27bcae8
+1689	4112	7552587766993727	CMakeFiles/EinsteinChess.dir/EinsteinChess_autogen/mocs_compilation.cpp.obj	6afae5c8658b9855
+1784	4155	7552587767942404	CMakeFiles/EinsteinChess.dir/main.cpp.obj	e14ab055e5c509d0
+1862	4765	7552587768714485	CMakeFiles/EinsteinChess.dir/widget.cpp.obj	40c41daad87fb29f
+4765	5215	7552587797751707	EinsteinChess.exe	da877c69a1d3520c
